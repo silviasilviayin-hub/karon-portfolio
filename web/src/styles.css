@@ -319,7 +319,7 @@ canvas {
   letter-spacing: 0.02em;
 }
 
-/* ---------- 右上角 GitHub 占位与中英切换 ---------- */
+/* ---------- 右上角 GitHub 链接与中英切换 ---------- */
 .header-actions {
   position: fixed;
   top: 16px;
@@ -354,10 +354,10 @@ canvas {
   width: 36px;
   min-width: 36px;
   padding: 0;
-  cursor: default;
 }
 
-.header-actions button:focus-visible {
+.header-actions button:focus-visible,
+.header-actions a:focus-visible {
   outline: 2px solid var(--ink);
   outline-offset: 3px;
 }
