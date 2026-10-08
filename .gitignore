@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-ssr/
+output/
+.playwright-cli/
+.playwright-mcp/
+.vite/
+*.tsbuildinfo
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+*.local

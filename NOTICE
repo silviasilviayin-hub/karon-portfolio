@@ -1,0 +1,37 @@
+# Attribution and asset notice
+
+## Original project
+
+This project is adapted from dayinji/sen-3d-resume:
+https://github.com/dayinji/sen-3d-resume
+
+Original source code: Copyright (c) 2026 Sen Zheng (SEN).
+The original MIT licence is retained in LICENSE.
+
+The upstream author's likeness, me.glb, sen.blend, personal images, work covers,
+résumé, social links and ZOOOP wordmark are not included in this repository.
+
+## Personal content
+
+Karon's résumé, descriptions, character, stickers, project imagery and website
+preview are personal content and assets. They are not licensed under the MIT
+source-code licence. Public availability is not permission to reuse a person's
+identity or these assets. Third-party brands and imagery retain their respective
+owners' rights.
+
+## Environment map
+
+web/public/textures/env.hdr is Studio Small 03 (2K HDR) by Greg Zaal / Poly Haven.
+Source: https://polyhaven.com/a/studio_small_03
+Download: https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/studio_small_03_2k.hdr
+Licence: CC0 — https://polyhaven.com/license
+MD5: ec6591c2a18e9bbb27206b99b28dade5
+
+The unidentified environment map bundled with the upstream checkout is not
+redistributed here. Consequently, local-clone lighting may differ from the
+current live deployment.
+
+## Fonts and dependencies
+
+Fonts are loaded from Google Fonts; local font binaries from the upstream
+checkout are not included. Dependencies retain their own licences.
