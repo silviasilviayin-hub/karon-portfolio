@@ -23,12 +23,12 @@ type Lang = 'en' | 'zh'
 
 const COPY = {
   en: {
-    title: 'About Karon',
-    paragraphs: ['I’m Karon, a web designer creating engaging, intuitive websites through design and code. I’m also learning to build AI agents and working towards becoming an AI Agent Engineer, exploring how AI turns ideas into action.'],
+    title: 'About Sylvia',
+    paragraphs: ['I’m Sylvia, a creator ecosystem and operations strategist with a background in music platforms. I build creator-growth initiatives, shape content strategies, and turn user insights into platform experiences that help creators grow and connect.'],
   },
   zh: {
-    title: 'About Karon',
-    paragraphs: ['我是 Karon，一名以网页设计为起点、探索 AI 与交互体验的创作者。我喜欢将设计与代码结合，把想法变成有趣、易用的网站。目前，我也在学习和实践 AI Agent 开发，努力成为一名 AI Agent 工程师，探索让 AI 真正参与并完成工作的更多可能性。'],
+    title: '关于 Sylvia',
+    paragraphs: ['我是 Sylvia，专注于创作者生态与运营策略，拥有音乐平台领域的工作经验。我关注创作者成长、内容策略与用户体验，擅长从用户洞察出发，将想法转化为推动创作者连接与增长的运营项目。'],
   },
 }
 
@@ -156,7 +156,7 @@ export default function App() {
 
       <div className="header-actions">
         <a
-          href="https://github.com/Kaiguang-Li/karon-portfolio"
+          href="https://github.com/silviasilviayin-hub/karon-portfolio"
           target="_blank"
           rel="noopener noreferrer"
           className="github-button"
@@ -182,11 +182,11 @@ export default function App() {
         <span className="hero-mark bl">+</span>
         <span className="hero-mark br">+</span>
         <div className="hero-meta hm-tl">
-          <span className="hm-name">Karon</span>
-          <span>{lang === 'zh' ? '网页设计师 · 硕士毕业生' : 'Web Designer · MSc Graduate'}</span>
+          <span className="hm-name">Sylvia Yin</span>
+          <span>{lang === 'zh' ? '创作者生态 · 运营策略' : 'Creator Ecosystem · Strategy'}</span>
         </div>
         <div className="hero-meta hm-tr">Portfolio — 2026</div>
-        <div className="hero-meta hm-right">{lang === 'zh' ? '英国 · 谢菲尔德' : 'Based in Sheffield, UK'}</div>
+        <div className="hero-meta hm-right">{lang === 'zh' ? '音乐 · 内容 · 创作者增长' : 'Music · Content · Creator Growth'}</div>
       </motion.div>
 
       {/* 可滚动内容 */}
