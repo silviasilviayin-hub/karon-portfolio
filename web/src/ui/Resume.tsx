@@ -2,7 +2,9 @@ import { motion } from 'framer-motion'
 import { SOCIAL_ICONS } from './SocialIcons'
 import { FOCUS_POINTS } from '../data/focusPoints'
 
-// 履历数据（双语）。英文为译稿，可按需润色。
+// Resume entries map one-to-one to the five camera focus points.
+// The first entry is the role overview; the remaining entries are selected projects
+// completed within the same NetEase Cloud Music role, not separate jobs.
 interface ResumeGroup {
   heading?: string
   logoImg?: string
@@ -19,79 +21,111 @@ interface ResumeEntry {
   points?: string[]
   groups?: ResumeGroup[]
 }
+
 const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
-  "en": {
-    "title": "Résumé",
-    "entries": [
+  en: {
+    title: 'Experience',
+    entries: [
       {
-        "period": "2016–2021",
-        "place": "Sichuan University",
-        "role": "BSc in Optical Information Science\nBA in Economics"
+        period: 'Jul 2021 – Nov 2023',
+        place: 'NetEase Cloud Music',
+        role: 'Creator Operations',
+        points: [
+          'Worked across creator growth, content operations and platform experience on the Musician Platform.',
+          'Turned creator and user insights into operational strategies, repeatable workflows and product improvement proposals.',
+        ],
       },
       {
-        "period": "2021–2022",
-        "place": "Institute of Information Display, Sichuan University",
-        "role": "Research Assistant (Image Encryption)",
-        "points": [
-          "Developed and benchmarked MATLAB image-encryption methods, including chaos-based approaches and the Arnold transform.",
-          "Explored diffraction-based encryption through optical field simulations and evaluated encryption quality and correctness."
-        ]
+        period: 'Jul 2021 – Nov 2023',
+        place: 'Creator Growth & User Operations',
+        role: 'Segmentation · Activation · Retention',
+        points: [
+          'Built user segments from behavioral data and translated them into differentiated engagement strategies and SOPs.',
+          'Improved creator activation and retention through check-in tasks, growth incentives and training initiatives; retention increased from 30% to 35%.',
+        ],
       },
       {
-        "period": "2023–2024",
-        "place": "Sheffield International College",
-        "role": "Pre-Master’s · Science & Engineering Pathway"
+        period: 'Jul 2021 – Nov 2023',
+        place: 'Potential Musician Support Plan',
+        role: 'Creator Discovery · Growth Strategy',
+        points: [
+          'Identified promising musicians and quality tracks with limited exposure, then developed selection criteria based on creator stage, audience size, release volume and listening signals.',
+          'Created a repeatable evaluation and support workflow, helping lay the groundwork for later algorithm-assisted discovery and creator self-service tools.',
+        ],
       },
       {
-        "period": "2024–2026",
-        "place": "University of Sheffield",
-        "role": "MSc Autonomous and Intelligent Systems"
+        period: 'Jul 2021 – Nov 2023',
+        place: 'Beat Marketplace',
+        role: '0-to-1 Content & Operations Strategy',
+        points: [
+          'Researched established overseas beat platforms and developed the content structure, submission review process and operating plan for a new marketplace section.',
+          'Curated and published beats, ran themed campaigns and adjusted promotion based on performance data. The largest single transaction exceeded RMB 20,000 around six months after launch.',
+        ],
       },
       {
-        "period": "2026–Present",
-        "place": "Web Designer",
-        "role": "Specialising in websites for small and medium-sized businesses and individual sellers"
-      }
-    ]
+        period: 'Jul 2021 – Nov 2023',
+        place: 'Content Campaigns & Product Collaboration',
+        role: 'Creator Storytelling · User Experience',
+        points: [
+          'Planned the NetEase Cloud Musician annual report campaign “Extraordinary Through Music, Because of You”, including an MBTI-inspired creator sharing mechanic; the topic surpassed 100,000 reads in its first week.',
+          'Worked with product and design teams on creator-fan interaction touchpoints, including the “Song Bullet Comments” entry upgrade, which increased daily clicks by 5%.',
+        ],
+      },
+    ],
   },
-  "zh": {
-    "title": "Résumé",
-    "entries": [
+  zh: {
+    title: '工作经历',
+    entries: [
       {
-        "period": "2016–2021",
-        "place": "四川大学",
-        "role": "光信息科学&经济学 · 本科"
+        period: '2021.07 – 2023.11',
+        place: '网易云音乐',
+        role: '创作者运营',
+        points: [
+          '在音乐人平台负责创作者增长、内容运营与平台体验相关工作。',
+          '从创作者和用户洞察出发，制定运营策略、沉淀执行 SOP，并推动产品体验优化。',
+        ],
       },
       {
-        "period": "2021–2022",
-        "place": "四川大学 · 信息显示研究所",
-        "role": "研究助理（图像加密）",
-        "points": [
-          "使用 MATLAB 实现并测试图像加密方案，包括基于混沌的方法、置乱–扩散结构及 Arnold 变换，完成调试与对比实验。",
-          "探索基于衍射模拟的加密方法，通过光场数值传播构建映射；使用直方图分析、相邻像素相关性、信息熵、NPCR/UACI 及正确性验证评估结果。"
-        ]
+        period: '2021.07 – 2023.11',
+        place: '创作者增长与用户运营',
+        role: '用户分层 · 激活 · 留存',
+        points: [
+          '基于用户行为数据搭建分层与标签体系，制定差异化触达策略和运营 SOP。',
+          '通过签到任务、创作者成长激励与培训机制提升活跃和留存，留存率由 30% 提升至 35%。',
+        ],
       },
       {
-        "period": "2023–2024",
-        "place": "谢菲尔德国际学院",
-        "role": "硕士预科 · 科学与工程方向"
+        period: '2021.07 – 2023.11',
+        place: '潜力音乐人扶持计划',
+        role: '创作者发现 · 成长策略',
+        points: [
+          '主动发现曝光不足但具备潜力的音乐人与优质作品，结合创作者阶段、粉丝规模、作品数量、发布频率及听歌判断建立筛选标准。',
+          '搭建可复用的评估与扶持流程，为后续算法辅助发现及创作者自助工具建设积累标准和经验。',
+        ],
       },
       {
-        "period": "2024–2026",
-        "place": "谢菲尔德大学",
-        "role": "自主与智能系统 · 理学硕士"
+        period: '2021.07 – 2023.11',
+        place: 'Beat 交易专区',
+        role: '从 0 到 1 的内容与运营策略',
+        points: [
+          '调研海外成熟 Beat 平台，规划专区内容结构、投稿审核流程与整体运营方案。',
+          '负责 Beat 内容筛选发布，策划专区活动，并根据数据持续调整推广策略。上线约 6 个月后，专区最大单笔交易额突破 2 万元。',
+        ],
       },
       {
-        "period": "2026–至今",
-        "place": "网页设计师",
-        "role": "专门服务中小商家和个人卖家"
-      }
-    ]
-  }
+        period: '2021.07 – 2023.11',
+        place: '内容策划与产品协作',
+        role: '创作者叙事 · 用户体验',
+        points: [
+          '策划网易云音乐人年度报告「因乐不凡，因为有你」，设计 MBTI 创作者人格分享机制，话题上线一周阅读量超过 10 万。',
+          '协同产品与设计团队优化音乐人与听众的互动入口，包括「歌曲弹幕」入口升级，日点击率提升约 5%。',
+        ],
+      },
+    ],
+  },
 }
 
-// 履历条目依次对应 glb 里的聚焦锚点（相机停靠点），顺序须与 entries 一致。
-// 名单是唯一真源，见 data/focusPoints.ts（Scene.tsx 也从那里取）。
+// Each entry corresponds to one camera focus anchor in the 3D scene.
 const POINT_ORDER = FOCUS_POINTS
 
 const EASE = [0.22, 1, 0.36, 1]
@@ -105,14 +139,13 @@ const itemV = {
 }
 
 function Group({ group }: { group: ResumeGroup }) {
-  const heading =
-    group.link ? (
-      <a className="about-link" href={group.link} target="_blank" rel="noopener noreferrer">
-        {group.heading}
-      </a>
-    ) : (
-      <span>{group.heading}</span>
-    )
+  const heading = group.link ? (
+    <a className="about-link" href={group.link} target="_blank" rel="noopener noreferrer">
+      {group.heading}
+    </a>
+  ) : (
+    <span>{group.heading}</span>
+  )
 
   return (
     <motion.div className="tl-group" variants={itemV}>
@@ -127,9 +160,7 @@ function Group({ group }: { group: ResumeGroup }) {
       </div>
       {group.items && (
         <ul className="tl-points">
-          {group.items.map((it, i) => (
-            <li key={i}>{it}</li>
-          ))}
+          {group.items.map((it, i) => <li key={i}>{it}</li>)}
         </ul>
       )}
       {group.links && (
@@ -167,14 +198,8 @@ function Entry({ entry, index }: { entry: ResumeEntry; index: number }) {
       viewport={{ once: true, margin: '-12% 0px -12% 0px' }}
     >
       <motion.span className="tl-dot" variants={itemV} aria-hidden="true" />
-      {/* tl-body 包住文字内容（点保持在外做时间轴标记）：移动端可给它加卡片衬底，
-          且它紧贴内容高度，不含 tl-entry 用于排布的大 padding。
-          用普通 div（非 motion）：framer 变体经 React context 穿透它，叶子元素仍是
-          tl-entry 的直接 stagger 子级，入场动画与包裹前完全一致。 */}
       <div className="tl-body">
-        <motion.div className="tl-period" variants={itemV}>
-          {entry.period}
-        </motion.div>
+        <motion.div className="tl-period" variants={itemV}>{entry.period}</motion.div>
         <motion.div className="tl-head" variants={itemV}>
           {entry.logo && (
             <span className="tl-logo-chip">
@@ -184,15 +209,11 @@ function Entry({ entry, index }: { entry: ResumeEntry; index: number }) {
           <h3 className="tl-place">{entry.place}</h3>
         </motion.div>
         {entry.role && (
-          <motion.div className="tl-role" variants={itemV}>
-            {entry.role}
-          </motion.div>
+          <motion.div className="tl-role" variants={itemV}>{entry.role}</motion.div>
         )}
         {entry.points && (
           <motion.ul className="tl-points" variants={itemV}>
-            {entry.points.map((p, i) => (
-              <li key={i}>{p}</li>
-            ))}
+            {entry.points.map((p, i) => <li key={i}>{p}</li>)}
           </motion.ul>
         )}
         {entry.groups && entry.groups.map((g, i) => <Group key={i} group={g} />)}
@@ -215,9 +236,7 @@ export default function Resume({ lang }: { lang: 'en' | 'zh' }) {
         {data.title}
       </motion.h2>
       <div className="timeline">
-        {data.entries.map((e, i) => (
-          <Entry key={i} entry={e} index={i} />
-        ))}
+        {data.entries.map((e, i) => <Entry key={i} entry={e} index={i} />)}
       </div>
     </section>
   )
